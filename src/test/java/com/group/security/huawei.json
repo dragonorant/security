@@ -1,0 +1,14 @@
+{
+  "security_group_rule": {
+    "security_group_id": "743c3195-9837-410f-9819-a68518c817c4",
+    "direction": "ingress",
+    "protocol": "null",
+    "description": "security group rule description",
+    "action": "deny",
+    "priority": "1",
+    "multiport": "1-65535",
+    "remote_ip_prefix": "192.168.2.254"
+  },
+{
+  "dry_run": true
+} }

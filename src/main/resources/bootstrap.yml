@@ -1,0 +1,27 @@
+server:
+  undertow:
+    threads:
+      io: 4
+      worker: 32
+  port: 8899
+spring:
+  application:
+    name: security
+  cloud:
+    nacos:
+      config:
+        namespace: public
+        group: DEFAULT_GROUP
+        server-addr: 192.168.2.254:8849
+        file-extension: yml
+  task:
+    scheduling:
+      pool:
+        size: 1
+      thread-name-prefix: security-group
+    execution:
+      shutdown:
+        # 线程关闭时是否等所有任务结束
+        await-termination: false
+        # 线程最大等待时间，防止线程陷入循环死掉
+        await-termination-period: 10s
